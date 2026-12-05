@@ -1,0 +1,133 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="Turn your business idea into a clear plan and confident pitch with PitchMate AI.">
+  <title>PitchMate AI — From Ideas to Impact</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="PitchMate AI home">
+      <span class="brand-mark">P<span>✦</span></span>
+      <span>PitchMate<span class="brand-ai">AI</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#workspace">Workspace</a><a href="#tools">AI tools</a><a href="#saved">My ideas</a>
+    </nav>
+    <div class="header-right">
+      <span class="status-pill"><i id="statusDot"></i><span id="statusText">Checking AI</span></span>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR STUDENT STARTUP COPILOT</div>
+        <h1>Big ideas deserve<br><span class="gradient-text">a bold beginning.</span></h1>
+        <p class="hero-subtitle">Think it. Shape it. Pitch it. Turn your rough business idea into a plan you can explain with confidence.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#workspace">Start building <span>↗</span></a>
+          <a class="button button-quiet" href="#tools">Explore the tools</a>
+        </div>
+        <div class="hero-note"><span class="sparkle">✦</span> Built for curious minds and future founders.</div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="float-card card-top"><span class="mini-icon purple">✦</span><div><b>Idea detected</b><small>Potential worth exploring</small></div><span class="tiny-check">✓</span></div>
+        <div class="idea-core"><div class="core-ring"></div><div class="core-icon">P<span>✦</span></div><div class="core-label">IDEA → IMPACT</div></div>
+        <div class="float-card card-bottom"><span class="mini-icon green">↗</span><div><b>Pitch ready</b><small>Your next big step starts here</small></div></div>
+        <div class="visual-star star-one">✧</div><div class="visual-star star-two">✦</div>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Workspace summary">
+      <div class="stat-card"><span class="stat-icon">◈</span><div><strong id="statAnalyses">0</strong><small>Analyses saved</small></div></div>
+      <div class="stat-card"><span class="stat-icon">✦</span><div><strong>5</strong><small>AI workspaces</small></div></div>
+      <div class="stat-card"><span class="stat-icon">⌁</span><div><strong>24/7</strong><small>Build at your pace</small></div></div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR STARTUP TOOLKIT</div><h2>One idea. <span class="gradient-text">Five ways forward.</span></h2></div>
+        <p>Choose the kind of help you need right now.</p>
+      </div>
+      <div class="tool-grid">
+        <button class="tool-card active" data-task="analyze"><span class="tool-icon icon-violet">⌕</span><span class="tool-number">01 / UNDERSTAND</span><b>Analyze my idea</b><small>Get a clear, balanced review of your business idea.</small><span class="tool-arrow">↗</span></button>
+
+        <button class="tool-card" data-task="shape"><span class="tool-icon icon-blue">✧</span><span class="tool-number">02 / REFINE</span><b>Shape your idea</b><small>Turn a rough thought into a practical concept.</small><span class="tool-arrow">↗</span></button>
+
+        <button class="tool-card" data-task="market"><span class="tool-icon icon-green">◎</span><span class="tool-number">03 / DISCOVER</span><b>Explore the market</b><small>Understand customers, opportunities and risks.</small><span class="tool-arrow">↗</span></button>
+
+        <button class="tool-card" data-task="pitch"><span class="tool-icon icon-orange">↗</span><span class="tool-number">04 / PRESENT</span><b>Prepare your pitch</b><small>Build a confident pitch and prepare for questions.</small><span class="tool-arrow">↗</span></button>
+
+        <button class="tool-card" data-task="roadmap">
+          <span class="tool-icon icon-blue">⌁</span>
+          <span class="tool-number">05 / PLAN</span>
+          <b>Create my roadmap</b>
+          <small>Get a step-by-step action plan to turn your idea into a business.</small>
+          <span class="tool-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE WORKSPACE</div><h2>Let's make it <span class="gradient-text">happen.</span></h2></div>
+        <span class="secure-label">♢ Private by design</span>
+      </div>
+      <div class="workspace">
+        <div class="input-panel">
+          <div class="panel-top"><div><span class="panel-kicker">YOUR IDEA STUDIO</span><h3 id="selectedTitle">Analyze my idea</h3></div><span class="step-badge">STEP 01</span></div>
+          <p class="panel-description" id="selectedDescription">Let's understand the potential, challenges and next steps for your idea.</p>
+          <label for="ideaInput">Describe your business idea</label>
+          <textarea id="ideaInput" maxlength="4000" placeholder="Example: A student-friendly platform that connects local home bakers with people looking for fresh homemade snacks..."></textarea>
+          <div class="input-meta"><span>Be as clear as you can. You can start with a rough thought.</span><span id="charCount">0 / 4,000</span></div>
+          <div class="sample-row"><span>Need inspiration?</span><button type="button" id="sampleIdea">Try a sample idea ↗</button></div>
+          <button class="button button-primary generate-button" id="generateBtn"><span>Generate with AI</span><span class="button-spark">✦</span></button>
+          <p class="privacy-note">Your API key stays on the server. Avoid entering sensitive personal information.</p>
+        </div>
+        <div class="result-panel" id="resultPanel" aria-live="polite">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-illustration"><div class="empty-orbit"></div><span>✧</span></div>
+            <div class="eyebrow">YOUR RESULTS WILL APPEAR HERE</div>
+            <h3>Your next breakthrough<br>starts with one idea.</h3>
+            <p>Select a tool, describe your idea and let PitchMate help you take the next step.</p>
+            <div class="empty-chips"><span>Clear insights</span><span>Practical steps</span><span>Pitch-ready</span></div>
+          </div>
+          <div class="loading-state hidden" id="loadingState"><div class="loader"></div><h3>Thinking it through...</h3><p>PitchMate is working on your idea. This can take a little while.</p><div class="loading-track"><span></span></div></div>
+          <div class="result-content hidden" id="resultContent">
+            <div class="result-header"><div><span class="panel-kicker">PITCHMATE INSIGHTS</span><h3 id="resultTitle">Your idea analysis</h3></div><span class="result-spark">✦</span></div>
+            <div class="result-body" id="resultBody"></div>
+            <div class="result-actions"><button class="button button-primary" id="saveBtn">＋ Save analysis</button><button class="button button-outline" id="downloadBtn">↓ Download</button><button class="button button-outline" id="printBtn">Print / PDF</button></div>
+            <p class="saved-feedback" id="saveFeedback" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="saved-section section" id="saved">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR IDEA VAULT</div><h2>Keep your progress <span class="gradient-text">close.</span></h2></div>
+        <span class="local-label">Saved on this device</span>
+      </div>
+      <div class="saved-list" id="savedList"><div class="saved-empty">No saved analyses yet. Your work will show up here when you save it.</div></div>
+    </section>
+
+    <section class="closing-banner">
+      <div><span class="eyebrow">YOUR IDEA HAS A PLACE TO START</span><h2>Make the first move.<br><span class="gradient-text">The rest is built step by step.</span></h2></div>
+      <a href="#workspace" class="button button-primary">Back to workspace ↗</a>
+      <div class="banner-decoration">✦</div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">P<span>✦</span></span><span>PitchMate<span class="brand-ai">AI</span></span></a><span>From Ideas to Impact.</span><span class="footer-right">A learning tool for the next generation of founders.</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
